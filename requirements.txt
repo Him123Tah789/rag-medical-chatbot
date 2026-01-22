@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+pypdf
+openai
+python-multipart
+redis
+requests
+transformers
